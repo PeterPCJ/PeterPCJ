@@ -8,8 +8,8 @@ Me chamo Peter e sou apaixonado por tecnologia e programação, especialmente de
     <a href="https://www.youtube.com/@jp_peter">
         <img 
             alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
+            title="Subscribe to my channel" 
+            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCRoqu3yT0qiJbot4UUD8SIA?color=%23E05D44&label=Subscribe-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
         />
     </a>
 </p>
